@@ -1,0 +1,9 @@
+spring.application.name=resource-service
+server.port=8082
+
+# Auth server public key endpoint
+spring.security.oauth2.resourceserver.jwt.issuer-uri=http://localhost:9000
+
+# Redis - same instance as auth server
+spring.data.redis.host=localhost
+spring.data.redis.port=6380
