@@ -33,7 +33,7 @@ build/
 .vscode/
 
 # Sensitive properties
-src/main/resources/application.properties
+
 
 # Logs
 *.log
